@@ -769,6 +769,16 @@
       "predicted": null,
       "ciLow": null,
       "ciHigh": null
+    },
+    {
+      "id": 1796750520178,
+      "date": "2026-12-07",
+      "qstart": "2026-10-01",
+      "day": 67,
+      "cases": 4305,
+      "predicted": null,
+      "ciLow": null,
+      "ciHigh": null
     }
   ],
   "qstart": "2026-10-01"
